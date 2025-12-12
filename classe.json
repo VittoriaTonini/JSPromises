@@ -36,8 +36,14 @@
             "cognome": "Hola"
         }
     ],
-    "orari":{
-        "mattina": ["Storia", "Scienze"],
-        "pomeriggio": ["Matematica", "Italiano"]
+    "orari": {
+        "mattina": [
+            "Storia",
+            "Scienze"
+        ],
+        "pomeriggio": [
+            "Matematica",
+            "Italiano"
+        ]
     }
 }
