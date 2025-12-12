@@ -47,3 +47,12 @@ timeoutPromise("hi there", 1000) //se la promise viene risolta correttamente, il
   .catch(e => {
     console.log("error: " + e);
   })
+
+  //async e await
+  async function hello(){ //async ci permette di rendere una funzione asincrona, pur scrivendola come una sincrona
+    return greeting = await Promise.resolve("hello"); //await è la kwyword che mettiamo quando stiamo aspettandoil risultato di una promise
+  }
+
+  hello().then((value) => {
+    console.log(value);
+  })
