@@ -46,6 +46,7 @@ timeoutPromise("hi there", 1000) //se la promise viene risolta correttamente, il
   })
   .catch(e => {
     console.log("error: " + e);
+    
   })
 
   //async e await
@@ -55,4 +56,20 @@ timeoutPromise("hi there", 1000) //se la promise viene risolta correttamente, il
 
   hello().then((value) => {
     console.log(value);
+  })
+
+  //riscrittura della funzione di prima con async e await
+  async function myFetch(){
+    let response = await fetch("cake.jpg");
+    let myBlob = await response.blob();
+
+    let objectURL = URL.createObjectURL(myBlob); 
+    let image = document.createElement("img");
+    image.src = objectURL; 
+    image.classList.add("fetched-image"); 
+    document.body.appendChild(image);
+  }
+
+  myFetch().catch(e => {
+    console.log("There has been a problem with your fetch operation: " + e.message);    
   })
